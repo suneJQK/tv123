@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.48,<2
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
+easyocr==1.7.2
+Pillow>=10,<12
+numpy==1.26.4
+google-genai==2.14.0
